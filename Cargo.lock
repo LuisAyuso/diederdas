@@ -364,9 +364,9 @@ checksum = "f27ae1dd37df86211c42e150270f82743308803d90a6f6e6651cd730d5e1732f"
 
 [[package]]
 name = "dfui"
-version = "0.1.2"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a9f33f092c28ed611adbb38fedd75bcec8a3b4ea88d5bf5f70b5f60732d1a84d"
+checksum = "f40add827df69ecd2b0b453749e27b64f014ce61cb56fd6f40a94ac559a2aeb9"
 dependencies = [
  "arboard",
  "bytemuck",
@@ -1793,7 +1793,6 @@ checksum = "31f7bd2d97198df05186f93a3a3c306845f40e8b3c22bf9279cdd7e5cf5fea7d"
 dependencies = [
  "serde",
  "slotmap",
- "smallvec",
 ]
 
 [[package]]
