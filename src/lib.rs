@@ -476,11 +476,11 @@ pub fn data_dir() -> PathBuf {
 
 #[cfg(target_os = "android")]
 #[unsafe(no_mangle)]
-fn android_main(app: dfui::AndroidApp) {
+fn android_main(app: dfui_android_glue::AndroidApp) {
     // The data dir root, not files/: progress written by the earlier Tauri build lives there.
     let dir = app.internal_data_path().and_then(|d| d.parent().map(PathBuf::from)).expect("app data dir");
-    let dark = dfui::android::with_activity(&app, night_mode).unwrap_or(false);
-    dfui::run_android(Artikel::new(dir, dark), app);
+    let dark = dfui_android_glue::with_activity(&app, night_mode).unwrap_or(false);
+    dfui_android_glue::run(Artikel::new(dir, dark), app);
 }
 
 /// Whether the system is in dark mode: `Configuration.uiMode & UI_MODE_NIGHT_MASK == UI_MODE_NIGHT_YES`.
